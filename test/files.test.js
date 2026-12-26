@@ -21,7 +21,7 @@ test('uniqueNames numbers duplicates', () => {
 
 test('folderFor expands domain and date', () => {
   const d = new Date(2026, 11, 18);
-  assert.equal(folderFor('Dexter/{domain}/{date}', 'https://www.example.com/x', d), 'Dexter/example.com/2026-12-18');
+  assert.equal(folderFor('Trawl/{domain}/{date}', 'https://www.example.com/x', d), 'Trawl/example.com/2026-12-18');
   assert.equal(folderFor('', 'https://example.com'), '');
 });
 
