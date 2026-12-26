@@ -1,12 +1,12 @@
-# Contributing to Dexter
+# Contributing to Trawl
 
 Thanks for helping out. Bug reports, ideas and pull requests are all welcome.
 
 ## Setup
 
 ```bash
-git clone https://github.com/Arax7X/dexter
-cd dexter
+git clone https://github.com/Arax7X/trawl
+cd trawl
 npm install
 ```
 
