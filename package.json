@@ -1,6 +1,6 @@
 {
-  "name": "dexter",
-  "version": "0.6.0",
+  "name": "trawl",
+  "version": "0.7.0",
   "private": true,
   "description": "Chrome extension that finds and downloads the media on any page.",
   "type": "module",
@@ -21,6 +21,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Arax7X/dexter"
+    "url": "https://github.com/Arax7X/trawl"
   }
 }

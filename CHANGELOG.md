@@ -1,8 +1,18 @@
 # Changelog
 
-All notable changes to Dexter (called Atlas Grab before 0.4.0) are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+All notable changes to Trawl (called Dexter from 0.4.0 to 0.6.0, and Atlas Grab before that) are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.7.0] - 2026-12-26
+
+### Changed
+- **Renamed to Trawl.** The extension, its files and the repository are now called Trawl (github.com/Arax7X/trawl; the old address redirects). Release files are now `trawl-<version>.zip` and `trawl-firefox-<version>.zip`.
+- The default download folder is now `Trawl/{domain}/{date}`. If you changed the folder in Settings, your choice is kept.
+- The Firefox build has a new add-on ID, `trawl@arax7x.github.io`.
+
+### Fixed
+- Updating from Dexter removes Dexter's hover button script before adding Trawl's, so the button never appears twice.
 
 ## [0.6.0] - 2026-12-22
 
@@ -55,10 +65,11 @@ All notable changes to Dexter (called Atlas Grab before 0.4.0) are listed here. 
 ### Added
 - First release: page scanner, popup, gallery with ZIP export, and settings.
 
-[Unreleased]: https://github.com/Arax7X/dexter/compare/v0.6.0...HEAD
-[0.6.0]: https://github.com/Arax7X/dexter/compare/v0.5.0...v0.6.0
-[0.5.0]: https://github.com/Arax7X/dexter/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/Arax7X/dexter/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/Arax7X/dexter/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/Arax7X/dexter/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/Arax7X/dexter/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Arax7X/trawl/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/Arax7X/trawl/compare/v0.6.0...v0.7.0
+[0.6.0]: https://github.com/Arax7X/trawl/compare/v0.5.0...v0.6.0
+[0.5.0]: https://github.com/Arax7X/trawl/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/Arax7X/trawl/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/Arax7X/trawl/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/Arax7X/trawl/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/Arax7X/trawl/releases/tag/v0.1.0
