@@ -1,8 +1,8 @@
 // Turning the hover save button on and off.
 import { loadSettings, saveSettings } from './core.js';
 
-const SCRIPT_ID = 'dexter-hover';
-const LEGACY_IDS = ['atlas-grab-hover']; // registered by versions before the rename
+const SCRIPT_ID = 'trawl-hover';
+const LEGACY_IDS = ['atlas-grab-hover', 'dexter-hover']; // registered by versions before each rename
 const ORIGINS = { origins: ['<all_urls>'] };
 
 async function registered() {

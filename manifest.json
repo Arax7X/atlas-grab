@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Dexter",
-  "version": "0.6.0",
+  "name": "Trawl",
+  "version": "0.7.0",
   "description": "Find every image, video, audio file and document on a page, then download what you pick, one by one or as a ZIP.",
   "permissions": [
     "activeTab",
@@ -13,7 +13,7 @@
     "<all_urls>"
   ],
   "action": {
-    "default_title": "Dexter",
+    "default_title": "Trawl",
     "default_popup": "src/popup.html",
     "default_icon": {
       "16": "icons/icon16.png",
@@ -34,7 +34,7 @@
       "suggested_key": {
         "default": "Alt+Shift+G"
       },
-      "description": "Open Dexter"
+      "description": "Open Trawl"
     }
   },
   "background": {
