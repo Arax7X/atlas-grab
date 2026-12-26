@@ -1,6 +1,6 @@
 // Builds the store packages with the extension's own ZIP writer (no zip tool needed):
-//   dist/dexter-<version>.zip          Chrome, Edge, Brave and other Chromium browsers
-//   dist/dexter-firefox-<version>.zip  Firefox 140 and later
+//   dist/trawl-<version>.zip          Chrome, Edge, Brave and other Chromium browsers
+//   dist/trawl-firefox-<version>.zip  Firefox 140 and later
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { createZip } from '../src/lib/zip.js';
@@ -25,11 +25,11 @@ export function firefoxManifest(m) {
   delete ff.options_page;
   ff.browser_specific_settings = {
     gecko: {
-      id: 'dexter@arax7x.github.io',
+      id: 'trawl@arax7x.github.io',
       strict_min_version: '140.0',
       data_collection_permissions: { required: ['none'] }
     },
-    // Dexter is built for desktop; this only keeps the manifest valid for Android tooling.
+    // Trawl is built for desktop; this only keeps the manifest valid for Android tooling.
     gecko_android: { strict_min_version: '142.0' }
   };
   return ff;
@@ -44,8 +44,8 @@ function write(name, manifestJson) {
 }
 
 mkdirSync('dist', { recursive: true });
-write(`dist/dexter-${version}.zip`, manifest);
-write(`dist/dexter-firefox-${version}.zip`, firefoxManifest(manifest));
+write(`dist/trawl-${version}.zip`, manifest);
+write(`dist/trawl-firefox-${version}.zip`, firefoxManifest(manifest));
 
 // Unpacked Firefox build, for `npm run lint:firefox` and about:debugging.
 rmSync('dist/firefox', { recursive: true, force: true });

@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea for Dexter
+description: Suggest an idea for Trawl
 labels: [enhancement]
 body:
   - type: textarea
@@ -11,4 +11,4 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: How could Dexter help?
+      label: How could Trawl help?
